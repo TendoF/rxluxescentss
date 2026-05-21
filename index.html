@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RK LuXe Scents - Affordable Luxury Fragrances Zimbabwe</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --gold:#c9963e;
+    --gold-dark:#8a6320;
+    --gold-mid:#d4a84b;
+    --dark:#1a0a2e;
+    --dark2:#0d0618;
+    --dark-mid:#2d1a4a;
+    --accent:#e8c47a;
+    --accent2:#f0d090;
+    --red:#c0392b;
+    --text:#1a1a1a;
+    --text-light:#555;
+    --text-muted:#888;
+    --bg:#fff;
+    --bg-light:#f8f6ff;
+    --bg-card:#f4f2f8;
+    --border:#e8e0f0;
+    --radius:12px;
+    --radius-sm:8px;
+  }
+  body{font-family:'DM Sans',sans-serif;font-size:14px;color:var(--text);background:var(--bg);scrollbar-width:thin;scrollbar-color:#1a0a2e #f4f2f8}
+  ::-webkit-scrollbar{width:6px;height:6px}
+  ::-webkit-scrollbar-track{background:#f4f2f8;border-radius:10px}
+  ::-webkit-scrollbar-thumb{background:#1a0a2e;border-radius:10px}
+  ::-webkit-scrollbar-thumb:hover{background:#2d1a4a}
+  a{text-decoration:none;color:inherit}
+  img{max-width:100%;display:block}
+  button{cursor:pointer;font-family:inherit}
+
+  /* TOPBAR */
+  .topbar{background:#1a0a2e;color:#fff;font-size:12px;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;width:100%;box-sizing:border-box}
+  .topbar-center{flex:1;text-align:center}
+  .topbar-center a{color:#e8c47a;text-decoration:underline;margin-left:8px}
+  .topbar-right{display:flex;gap:16px;align-items:center;flex-shrink:0}
+  .topbar-right select{background:transparent;border:none;color:#fff;font-size:12px;cursor:pointer;font-family:inherit}
+
+  /* HEADER */
+  header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:0 24px;width:100%;box-sizing:border-box}
+  .header-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:20px;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0}
+  .logo-icon{width:52px;height:52px;background:linear-gradient(135deg,#1a0a2e,#2d1a4a);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#e8c47a;font-size:22px;font-weight:700;flex-shrink:0}
+  .logo-text{font-size:16px;font-weight:700;color:var(--dark);line-height:1.2}
+  .logo-text span{display:block;font-size:11px;font-weight:400;color:var(--text-muted)}
+  nav{display:flex;align-items:center;gap:4px;margin:0 12px;flex-shrink:0}
+  .nav-link{padding:8px 14px;font-size:13.5px;font-weight:500;color:var(--text);border-radius:6px;transition:.2s;white-space:nowrap;display:flex;align-items:center;gap:4px}
+  .nav-link:hover{background:var(--bg-light)}
+  .search-bar{flex:1;position:relative;max-width:420px;min-width:0}
+  .search-bar input{width:100%;padding:9px 40px 9px 16px;border:1.5px solid var(--border);border-radius:24px;font-size:13.5px;font-family:inherit;outline:none;transition:.2s}
+  .search-bar input:focus{border-color:var(--dark)}
+  .search-bar button{position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--text-muted);font-size:15px}
+  .header-actions{display:flex;align-items:center;gap:16px;margin-left:auto;flex-shrink:0}
+  .header-btn{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:500;color:var(--text);cursor:pointer;padding:6px 8px;border-radius:6px;transition:.2s;background:none;border:none}
+  .header-btn:hover{background:var(--bg-light)}
+  .cart-count{background:#c9963e;color:#fff;border-radius:50%;width:18px;height:18px;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;border:none;background:none;flex-shrink:0}
+  .hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:.3s}
+
+  /* MOBILE NAV */
+  .mobile-nav{display:none;position:fixed;top:0;left:0;width:280px;height:100vh;background:#fff;z-index:200;padding:24px 20px;box-shadow:4px 0 20px rgba(0,0,0,.15);transform:translateX(-100%);transition:.3s;overflow-y:auto}
+  .mobile-nav.open{transform:translateX(0)}
+  .mobile-nav-close{position:absolute;top:16px;right:16px;background:none;border:none;font-size:20px;cursor:pointer}
+  .mobile-nav .logo{margin-bottom:28px}
+  .mobile-nav a{display:block;padding:13px 0;font-size:15px;font-weight:500;border-bottom:1px solid var(--border);color:var(--text)}
+  .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:150}
+  .overlay.open{display:block}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    min-height:480px;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(140deg,#0d0618 0%,#1a0a2e 15%,#2d1a4a 35%,#4a2c6e 52%,#2d1a4a 70%,#1a0a2e 85%,#0d0618 100%);
+    width:100%;
+    box-sizing:border-box;
+  }
+  .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(112deg,transparent 15%,rgba(201,150,62,.18) 38%,transparent 55%),linear-gradient(68deg,transparent 30%,rgba(232,196,122,.12) 52%,transparent 68%);pointer-events:none}
+  .hero::after{content:'';position:absolute;top:-150px;right:-80px;width:680px;height:680px;border-radius:50%;background:radial-gradient(circle,rgba(201,150,62,.22) 0%,rgba(138,99,32,.10) 40%,transparent 68%);pointer-events:none}
+  .hero-inner{max-width:1320px;margin:0 auto;padding:60px 40px;display:flex;align-items:center;width:100%;gap:40px;position:relative;z-index:2;box-sizing:border-box}
+  .hero-text{flex:1;min-width:0}
+  .hero-text h1{font-size:clamp(28px,4.6vw,64px);font-weight:800;color:#ffffff;line-height:1.12;margin-bottom:16px;text-shadow:0 2px 12px rgba(0,0,0,.8),0 4px 40px rgba(0,0,0,.6)}
+  .hero-text .hero-subtitle{font-size:16px;color:#e8c47a;margin-bottom:10px;line-height:1.7;max-width:400px;font-weight:700;letter-spacing:.02em}
+  .hero-text .hero-body{font-size:14px;color:rgba(255,255,255,.85);margin-bottom:28px;max-width:400px;line-height:1.65}
+  .btn-primary{display:inline-flex;align-items:center;gap:8px;background:rgba(201,150,62,.25);color:#e8c47a;padding:12px 30px;border-radius:4px;font-size:14px;font-weight:700;border:2px solid rgba(201,150,62,.85);transition:.2s;cursor:pointer;backdrop-filter:blur(4px)}
+  .btn-primary:hover{background:rgba(201,150,62,.45);border-color:#e8c47a;color:#fff}
+  .hero-img{flex:1;max-width:500px;display:flex;justify-content:flex-end;align-items:center;min-width:0}
+  .hero-img img{width:100%;max-height:360px;object-fit:cover;border-radius:16px;filter:drop-shadow(0 20px 60px rgba(0,0,0,.55))}
+
+  /* SECTIONS */
+  .section{padding:56px 24px;width:100%;box-sizing:border-box}
+  .section-inner{max-width:1320px;margin:0 auto;width:100%;box-sizing:border-box}
+  .section-title{font-size:22px;font-weight:700;margin-bottom:28px;color:var(--text)}
+  .cat-section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+  .cat-section-header h2{font-size:22px;font-weight:700;color:var(--text);display:flex;align-items:center;gap:10px}
+  .cat-section-header h2 i{color:var(--dark);font-size:20px}
+  .cat-section-header .view-all{font-size:13.5px;font-weight:600;color:var(--dark);border:1.5px solid var(--dark);padding:7px 16px;border-radius:20px;transition:.2s;white-space:nowrap;flex-shrink:0}
+  .cat-section-header .view-all:hover{background:var(--dark);color:#fff}
+
+  /* CATEGORIES */
+  .categories-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;width:100%}
+  .cat-card{border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:3/4;cursor:pointer;transition:.25s}
+  .cat-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.12)}
+  .cat-card img{width:100%;height:100%;object-fit:cover}
+  .cat-label{position:absolute;top:14px;left:14px;font-size:14px;font-weight:700;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+
+  /* PAGINATED SLIDERS */
+  .pag-wrap{position:relative;width:100%}
+  .pag-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:100%}
+  .pag-nav{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:20px}
+  .pag-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--border);background:#fff;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s;color:var(--text);font-weight:700}
+  .pag-btn:hover:not(:disabled){border-color:var(--dark);background:var(--dark);color:#fff}
+  .pag-btn:disabled{opacity:.3;cursor:default}
+  .pag-dots{display:flex;gap:6px;align-items:center}
+  .pag-dot{width:7px;height:7px;border-radius:50%;background:var(--border);transition:.3s;border:none;padding:0;cursor:pointer}
+  .pag-dot.active{background:var(--dark);width:22px;border-radius:4px}
+
+  /* PRODUCTS */
+  .products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:100%}
+  .product-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:box-shadow .2s,border-color .2s;position:relative;min-width:0}
+  .product-card:hover{border-color:#bbb;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+  .product-img{background:#f8f6ff;border-bottom:1px solid #f0ecf8;aspect-ratio:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:8px}
+  .product-img img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+  .wishlist-btn{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;background:#fff;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--text-muted);transition:.2s;z-index:2}
+  .wishlist-btn:hover,.wishlist-btn.active{color:#e74c3c;border-color:#e74c3c}
+  .product-info{padding:14px}
+  .product-name{font-size:13.5px;font-weight:600;margin-bottom:4px;line-height:1.4}
+  .product-desc{font-size:12px;color:var(--text-muted);margin-bottom:8px;line-height:1.5}
+  .product-stars{display:flex;align-items:center;gap:4px;margin-bottom:10px}
+  .stars{color:#c9963e;font-size:12px}
+  .review-count{font-size:11px;color:var(--text-muted)}
+  .product-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .product-price{font-size:15px;font-weight:700}
+  .product-price sup{font-size:10px;font-weight:600}
+  .product-price .old-price{font-size:12px;color:var(--text-muted);text-decoration:line-through;font-weight:400;margin-left:4px}
+  .btn-cart{border:1.5px solid var(--text);background:#fff;padding:7px 14px;border-radius:20px;font-size:12.5px;font-weight:600;transition:.2s;white-space:nowrap}
+  .btn-cart:hover{background:var(--dark);color:#fff;border-color:var(--dark)}
+
+  /* BRANDS */
+  .brands-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:100%}
+  .brand-card{background:var(--bg-light);border:1.5px solid var(--border);border-radius:var(--radius);padding:16px 20px;display:flex;align-items:center;gap:14px;cursor:pointer;transition:.2s}
+  .brand-card:hover{border-color:var(--dark);background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .brand-info .brand-name{font-size:14px;font-weight:600}
+  .brand-info .brand-sub{font-size:12px;color:var(--text-muted);margin-top:2px}
+
+  /* SAVINGS */
+  .savings-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;width:100%}
+  .savings-card{border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:.2s}
+  .savings-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.1)}
+  .savings-top{padding:20px 20px 16px}
+  .savings-top .save-label{font-size:13px;font-weight:600;margin-bottom:6px}
+  .savings-top .save-amount{font-size:36px;font-weight:800;line-height:1}
+  .savings-top .save-amount sup{font-size:18px;vertical-align:super}
+  .savings-top p{font-size:13px;margin-top:10px;line-height:1.5}
+  .savings-img{aspect-ratio:4/3;overflow:hidden}
+  .savings-img img{width:100%;height:100%;object-fit:cover}
+  .savings-card:nth-child(1) .savings-top{background:#f5e6c8;color:#8a6320}
+  .savings-card:nth-child(2) .savings-top{background:#fce4e4;color:#c0392b}
+  .savings-card:nth-child(3) .savings-top{background:#f0e8d8;color:#8a6320}
+  .savings-card:nth-child(4) .savings-top{background:#e8e0f0;color:#2d1a4a}
+
+  /* CASHBACK BANNER */
+  .cashback-banner{background:#f0e4d4;border-radius:var(--radius);padding:48px 56px;display:flex;align-items:center;justify-content:space-between;gap:40px;overflow:hidden;position:relative;width:100%;box-sizing:border-box}
+  .cashback-banner h2{font-size:clamp(24px,3vw,44px);font-weight:800;color:var(--text)}
+  .cashback-banner p{font-size:14px;color:var(--text-light);margin-top:8px}
+  .cashback-cards{max-width:280px;flex-shrink:0}
+  .cashback-cards img{border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.15);width:100%}
+
+  /* DARK BANNER */
+  .dark-banner-wrapper{padding:0 24px;width:100%;box-sizing:border-box;max-width:1320px;margin:0 auto}
+  .dark-banner{background:var(--dark);border-radius:var(--radius);padding:56px;display:flex;align-items:center;gap:48px;overflow:hidden;position:relative;width:100%;box-sizing:border-box}
+  .dark-banner-text h2{font-size:clamp(24px,3vw,44px);font-weight:800;color:#fff;margin-bottom:12px}
+  .dark-banner-text p{font-size:14px;color:rgba(255,255,255,.75);line-height:1.7;max-width:380px}
+  .dark-banner-text .btn-outline{display:inline-flex;align-items:center;gap:8px;border:2px solid #e8c47a;color:#e8c47a;padding:12px 28px;border-radius:40px;font-size:14px;font-weight:600;margin-top:24px;transition:.2s;background:none;cursor:pointer}
+  .dark-banner-text .btn-outline:hover{background:#e8c47a;color:var(--dark)}
+  .dark-banner-img{flex:1;max-width:500px;min-width:0}
+  .dark-banner-img img{border-radius:12px;width:100%;max-height:320px;object-fit:cover}
+
+  /* FILTER PILLS */
+  .filter-pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+  .pill{padding:8px 18px;border:1.5px solid var(--border);border-radius:24px;font-size:13px;font-weight:500;cursor:pointer;transition:.2s;background:#fff;white-space:nowrap}
+  .pill:hover{border-color:var(--text)}
+  .pill.active{background:var(--dark);color:#fff;border-color:var(--dark)}
+
+  /* TRENDING */
+  .trending-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}
+  .trending-card{border-radius:var(--radius);overflow:hidden;position:relative;cursor:pointer;transition:.2s}
+  .trending-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.1)}
+  .trending-card img{width:100%;height:300px;object-fit:cover}
+  .trending-info{padding:18px}
+  .trending-info h3{font-size:17px;font-weight:700;margin-bottom:4px}
+  .trending-info p{font-size:13px;color:var(--text-muted)}
+  .trending-info .btn-dark{display:inline-flex;align-items:center;gap:6px;background:var(--text);color:#fff;padding:10px 20px;border-radius:24px;font-size:13px;font-weight:600;margin-top:14px;border:none;cursor:pointer;transition:.2s}
+  .trending-info .btn-dark:hover{background:var(--dark)}
+
+  /* STORES */
+  .stores-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:100%}
+  .store-card{border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:.2s;min-width:0}
+  .store-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.1)}
+  .store-img{aspect-ratio:4/3;overflow:hidden;position:relative}
+  .store-img img{width:100%;height:100%;object-fit:cover}
+  .store-info{padding:16px}
+  .store-info h4{font-size:14px;font-weight:700}
+  .store-info p{font-size:12px;color:var(--text-muted)}
+  .store-delivery{font-size:12px;color:#e44;font-weight:500;margin-top:6px;display:flex;align-items:center;gap:4px}
+
+  /* SERVICES */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;width:100%}
+  .service-card{border-radius:var(--radius);overflow:hidden;cursor:pointer;transition:.2s;min-width:0}
+  .service-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.1)}
+  .service-top{padding:24px;background:var(--bg-card)}
+  .service-top h3{font-size:15px;font-weight:700;margin-bottom:8px}
+  .service-top p{font-size:13px;color:var(--text-muted);line-height:1.6}
+  .service-img{aspect-ratio:4/3;overflow:hidden}
+  .service-img img{width:100%;height:100%;object-fit:cover}
+
+  /* FOOTER */
+  footer{background:#fff;border-top:1px solid var(--border);padding:56px 24px 0;width:100%;box-sizing:border-box}
+  .footer-inner{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+  .footer-brand p{font-size:13px;color:var(--text-muted);line-height:1.7;max-width:260px;margin-top:12px}
+  .footer-payments{margin-top:24px}
+  .footer-payments h5{font-size:12px;font-weight:600;color:var(--text-muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.05em}
+  .payment-icons{display:flex;flex-wrap:wrap;gap:8px}
+  .pay-badge{border:1.5px solid var(--border);border-radius:6px;padding:5px 10px;font-size:11px;font-weight:700;background:#fff}
+  .footer-col h4{font-size:14px;font-weight:700;margin-bottom:18px}
+  .footer-col ul{list-style:none}
+  .footer-col li{margin-bottom:10px}
+  .footer-col a{font-size:13px;color:var(--text-muted);transition:.2s}
+  .footer-col a:hover{color:var(--dark)}
+  .footer-bottom{border-top:1px solid var(--border);padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .footer-bottom-links{display:flex;gap:20px;flex-wrap:wrap}
+  .footer-bottom-links a{font-size:12px;color:var(--text-muted)}
+  .footer-bottom-links a:hover{color:var(--text)}
+  .footer-copy{font-size:12px;color:var(--text-muted)}
+
+  /* CART DRAWER */
+  .cart-drawer{position:fixed;top:0;right:-420px;width:420px;max-width:100vw;height:100vh;background:#fff;z-index:300;box-shadow:-4px 0 30px rgba(0,0,0,.15);transition:.35s;display:flex;flex-direction:column}
+  .cart-drawer.open{right:0}
+  .cart-header{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+  .cart-header h3{font-size:17px;font-weight:700}
+  .cart-close{background:none;border:none;font-size:20px;cursor:pointer;color:var(--text-muted)}
+  .cart-items{flex:1;overflow-y:auto;padding:20px 24px}
+  .cart-empty{text-align:center;padding:60px 0;color:var(--text-muted)}
+  .cart-empty i{font-size:48px;margin-bottom:16px;color:var(--border)}
+  .cart-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--border)}
+  .cart-item-img{width:70px;height:70px;border-radius:8px;object-fit:cover;background:#f8f6ff;border:1px solid var(--border);flex-shrink:0}
+  .cart-item-info{flex:1;min-width:0}
+  .cart-item-info h4{font-size:13.5px;font-weight:600;margin-bottom:4px}
+  .cart-item-info p{font-size:12px;color:var(--text-muted)}
+  .cart-item-price{font-size:14px;font-weight:700;margin-top:6px}
+  .cart-item-remove{background:none;border:none;color:var(--text-muted);font-size:13px;cursor:pointer;padding:4px;flex-shrink:0}
+  .cart-item-remove:hover{color:var(--red)}
+  .qty-ctrl{display:flex;align-items:center;gap:8px;margin-top:8px}
+  .qty-btn{width:26px;height:26px;border:1.5px solid var(--border);border-radius:6px;background:#fff;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+  .qty-btn:hover{border-color:var(--text)}
+  .qty-num{font-size:13px;font-weight:600;min-width:20px;text-align:center}
+  .cart-footer{padding:20px 24px;border-top:1px solid var(--border)}
+  .cart-total{display:flex;justify-content:space-between;font-size:16px;font-weight:700;margin-bottom:16px}
+  .btn-checkout{width:100%;padding:14px;background:var(--dark);color:#fff;border:none;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}
+  .btn-checkout:hover{background:var(--dark-mid)}
+
+  /* PDP */
+  .pdp-page{position:fixed;inset:0;background:#fff;z-index:500;overflow-y:auto;transform:translateY(100%);transition:transform .4s cubic-bezier(.4,0,.2,1)}
+  .pdp-page.open{transform:translateY(0)}
+  .pdp-topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--border);padding:0 24px;height:60px;display:flex;align-items:center;gap:16px}
+  .pdp-back{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--dark);background:none;border:1.5px solid var(--dark);cursor:pointer;padding:8px 16px;border-radius:24px;transition:.2s}
+  .pdp-back:hover{background:var(--dark);color:#fff}
+  .pdp-breadcrumb{font-size:13px;color:var(--text-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pdp-breadcrumb span{color:var(--text);font-weight:500}
+  .pdp-inner{max-width:1320px;margin:0 auto;padding:40px 24px 80px}
+  .pdp-main{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-bottom:60px}
+  .pdp-main-img{background:#f8f6ff;border:1.5px solid var(--border);border-radius:16px;aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:16px}
+  .pdp-main-img img{width:100%;height:100%;object-fit:cover}
+  .pdp-thumbs{display:flex;gap:10px;flex-wrap:wrap}
+  .pdp-thumb{width:80px;height:80px;border-radius:10px;border:2px solid var(--border);background:#fff;cursor:pointer;transition:.2s;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .pdp-thumb.active{border-color:var(--dark);box-shadow:0 0 0 2px rgba(26,10,46,.15)}
+  .pdp-thumb img{width:100%;height:100%;object-fit:cover}
+  .pdp-badge{display:inline-block;background:var(--dark);color:#e8c47a;font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:12px}
+  .pdp-name{font-size:28px;font-weight:700;line-height:1.2;margin-bottom:12px}
+  .pdp-stars-row{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+  .pdp-stars-row .stars{font-size:16px}
+  .pdp-stars-row span{font-size:13px;color:var(--text-muted)}
+  .pdp-price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .pdp-price{font-size:36px;font-weight:800;color:var(--text)}
+  .pdp-price sup{font-size:18px;vertical-align:super}
+  .pdp-old-price{font-size:18px;color:var(--text-muted);text-decoration:line-through;font-weight:400}
+  .pdp-monthly{font-size:13px;color:var(--text-muted);margin-bottom:20px}
+  .pdp-desc{font-size:14px;color:var(--text-light);line-height:1.75;margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+  .pdp-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:10px}
+  .pdp-stock-note{font-size:13px;color:var(--red);font-weight:600;margin-bottom:20px;display:flex;align-items:center;gap:6px}
+  .pdp-qty-row{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+  .pdp-qty-ctrl{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:10px;overflow:hidden}
+  .pdp-qty-ctrl .qty-btn{width:40px;height:40px;border:none;background:#fff;font-size:18px;transition:.2s}
+  .pdp-qty-ctrl .qty-btn:hover{background:var(--bg-light)}
+  .pdp-qty-ctrl .qty-num{font-size:15px;font-weight:700;min-width:36px;text-align:center;border-left:1px solid var(--border);border-right:1px solid var(--border);height:40px;display:flex;align-items:center;justify-content:center}
+  .pdp-btns{display:flex;gap:12px;margin-bottom:28px}
+  .pdp-btn-buy{flex:1;padding:15px;background:var(--dark);color:#fff;border:none;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}
+  .pdp-btn-buy:hover{background:var(--dark-mid)}
+  .pdp-btn-cart{flex:1;padding:15px;background:#fff;color:var(--text);border:1.5px solid var(--border);border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s}
+  .pdp-btn-cart:hover{border-color:var(--text);background:var(--bg-light)}
+  .pdp-delivery{background:var(--bg-light);border-radius:14px;padding:20px}
+  .pdp-delivery-item{display:flex;align-items:flex-start;gap:14px;padding:12px 0;border-bottom:1px solid var(--border)}
+  .pdp-delivery-item:last-child{border:none;padding-bottom:0}
+  .pdp-delivery-item i{color:var(--gold);margin-top:2px;font-size:16px;width:20px;flex-shrink:0}
+  .pdp-delivery-item h5{font-size:13.5px;font-weight:700;margin-bottom:3px}
+  .pdp-delivery-item p{font-size:12.5px;color:var(--text-muted);line-height:1.5}
+  .pdp-related{border-top:1px solid var(--border);padding-top:48px}
+  .pdp-related h3{font-size:20px;font-weight:700;margin-bottom:24px}
+  .pdp-related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+
+  /* TOAST */
+  .toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--dark);color:#e8c47a;padding:13px 24px;border-radius:30px;font-size:13.5px;font-weight:600;z-index:999;transition:.35s;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.2);opacity:0;max-width:90vw;text-align:center}
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+  /* RESPONSIVE */
+  @media(max-width:1100px){
+    .categories-grid{grid-template-columns:repeat(3,1fr)}
+    .products-grid{grid-template-columns:repeat(3,1fr)}
+    .footer-inner{grid-template-columns:1fr 1fr 1fr}
+    .pdp-main{grid-template-columns:1fr 1fr;gap:32px}
+    .pdp-related-grid{grid-template-columns:repeat(3,1fr)}
+    .brands-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(max-width:820px){
+    nav{display:none}
+    .search-bar{display:none}
+    .hamburger{display:flex}
+    .mobile-nav{display:block}
+    .hero-inner{flex-direction:column;padding:36px 20px 40px;gap:24px;text-align:center}
+    .hero-img{max-width:100%;justify-content:center}
+    .hero-img img{max-height:220px}
+    .hero-text h1{font-size:26px}
+    .hero-text .hero-subtitle{font-size:13px;margin:0 auto 8px}
+    .hero-text .hero-body{font-size:12px;margin:0 auto 20px}
+    .categories-grid{grid-template-columns:repeat(2,1fr)}
+    .products-grid{grid-template-columns:repeat(2,1fr)}
+    .brands-grid{grid-template-columns:1fr 1fr}
+    .savings-grid{grid-template-columns:1fr 1fr}
+    .trending-grid{grid-template-columns:1fr}
+    .stores-grid{grid-template-columns:1fr 1fr}
+    .services-grid{grid-template-columns:1fr}
+    .pag-grid{grid-template-columns:repeat(2,1fr)}
+    .cat-section-header{flex-direction:column;align-items:flex-start;gap:10px}
+    .footer-inner{grid-template-columns:1fr 1fr}
+    .dark-banner{flex-direction:column;padding:36px 24px}
+    .dark-banner-img{display:none}
+    .cashback-banner{flex-direction:column;padding:36px 24px}
+    .cashback-cards{max-width:100%}
+    .topbar-left,.topbar-right{display:none}
+    .pdp-main{grid-template-columns:1fr;gap:24px}
+    .pdp-name{font-size:22px}
+    .pdp-price{font-size:28px}
+    .pdp-related-grid{grid-template-columns:repeat(2,1fr)}
+    .pdp-btns{flex-direction:column}
+  }
+  @media(max-width:520px){
+    .section{padding:28px 14px}
+    header{padding:0 14px}
+    .header-inner{height:54px}
+    .logo-icon{width:40px;height:40px;font-size:16px}
+    .logo-text{font-size:14px}
+    .categories-grid{grid-template-columns:repeat(2,1fr)}
+    .products-grid{grid-template-columns:1fr 1fr}
+    .savings-grid{grid-template-columns:1fr}
+    .brands-grid{grid-template-columns:1fr}
+    .stores-grid{grid-template-columns:1fr}
+    .pag-grid{grid-template-columns:1fr 1fr}
+    .cart-drawer{width:100vw}
+    .cashback-banner{padding:28px 20px}
+    .pdp-related-grid{grid-template-columns:1fr 1fr}
+    .pdp-inner{padding:24px 14px 60px}
+    .pdp-main{gap:16px}
+    footer{padding:40px 14px 0}
+    .footer-inner{grid-template-columns:1fr;gap:24px}
+    .dark-banner{padding:28px 20px}
+  }
+  @media(max-width:380px){
+    .products-grid{grid-template-columns:1fr}
+    .pag-grid{grid-template-columns:1fr}
+    .categories-grid{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-left" style="flex-shrink:0">📞 WhatsApp Us</div>
+  <div class="topbar-center">Retail & Wholesale · Very Affordable · Located in Harare CBD &nbsp;|&nbsp; <a href="#">Shop Now</a></div>
+  <div class="topbar-right">
+    <select><option>Eng</option></select>
+    <select><option>Zimbabwe</option></select>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="hamburger" id="hamburgerBtn" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+    <a href="#" class="logo">
+      <div class="logo-icon"><i class="fa fa-spray-can"></i></div>
+      <div class="logo-text">RK LuXe Scents<span>Affordable Luxury Fragrances</span></div>
+    </a>
+    <nav>
+      <a href="#section-all" class="nav-link"><i class="fa fa-star" style="font-size:12px"></i> All</a>
+      <a href="#section-lattafa" class="nav-link"><i class="fa fa-spray-can" style="font-size:12px"></i> Lattafa</a>
+      <a href="#section-armaf" class="nav-link"><i class="fa fa-spray-can" style="font-size:12px"></i> Armaf</a>
+      <a href="#section-afnan" class="nav-link"><i class="fa fa-spray-can" style="font-size:12px"></i> Afnan</a>
+      <a href="#section-kayali" class="nav-link"><i class="fa fa-heart" style="font-size:12px"></i> Kay Ali</a>
+      <a href="#deals" class="nav-link"><i class="fa fa-tag" style="font-size:12px"></i> Deals</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" placeholder="Search fragrances..." id="searchInput" onkeyup="handleSearch(event)">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+    <div class="header-actions">
+      <button class="header-btn" onclick="toggleCart()">
+        <i class="fa fa-user"></i> Account
+      </button>
+      <button class="header-btn" onclick="toggleCart()">
+        <i class="fa fa-shopping-cart"></i> Cart
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="overlay" id="overlay" onclick="closeMobileNav()"></div>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" onclick="closeMobileNav()"><i class="fa fa-times"></i></button>
+  <a href="#" class="logo" style="margin-bottom:24px">
+    <div class="logo-icon" style="width:40px;height:40px;font-size:16px;color:#e8c47a"><i class="fa fa-spray-can"></i></div>
+    <div class="logo-text" style="font-size:14px">RK LuXe Scents</div>
+  </a>
+  <a href="#section-all" onclick="closeMobileNav()"><i class="fa fa-star" style="margin-right:8px;color:var(--dark)"></i> All Fragrances</a>
+  <a href="#section-lattafa" onclick="closeMobileNav()"><i class="fa fa-spray-can" style="margin-right:8px;color:var(--dark)"></i> Lattafa</a>
+  <a href="#section-armaf" onclick="closeMobileNav()"><i class="fa fa-spray-can" style="margin-right:8px;color:var(--dark)"></i> Armaf</a>
+  <a href="#section-afnan" onclick="closeMobileNav()"><i class="fa fa-spray-can" style="margin-right:8px;color:var(--dark)"></i> Afnan</a>
+  <a href="#section-kayali" onclick="closeMobileNav()"><i class="fa fa-heart" style="margin-right:8px;color:var(--dark)"></i> Kay Ali</a>
+  <a href="#deals" onclick="closeMobileNav()"><i class="fa fa-tag" style="margin-right:8px;color:var(--dark)"></i> Deals</a>
+  <a href="#brands" onclick="closeMobileNav()">Brands</a>
+  <a href="#" onclick="closeMobileNav()">Account</a>
+  <a href="#" onclick="toggleCart();closeMobileNav()">Cart</a>
+  <a href="#footer" onclick="closeMobileNav()">Help</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1>RK LuXe Scents</h1>
+      <p class="hero-subtitle">Affordable Luxury Fragrances</p>
+      <p class="hero-body">Retail & wholesale shop with very affordable prices. Premium brands including Lattafa, Armaf, Afnan, Kay Ali & more. Located in Harare CBD.</p>
+      <button class="btn-primary" onclick="scrollToSection('deals')"><i class="fa fa-shopping-bag"></i> Shop Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="perfumuez-removebg-preview.png" alt="Luxury Perfumes">
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="section-inner">
+    <h2 class="section-title">Shop By Brand</h2>
+    <div class="categories-grid">
+      <div class="cat-card" onclick="scrollToSection('section-lattafa')" style="background:#1a0a2e">
+        <img src="https://images.unsplash.com/photo-1547887538-047f2bd9c4c0?w=400&q=80" alt="Lattafa">
+        <div class="cat-label">Lattafa</div>
+      </div>
+      <div class="cat-card" onclick="scrollToSection('section-armaf')" style="background:#2d1a4a">
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" alt="Armaf">
+        <div class="cat-label">Armaf</div>
+      </div>
+      <div class="cat-card" onclick="scrollToSection('section-afnan')" style="background:#4a2c6e">
+        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&q=80" alt="Afnan">
+        <div class="cat-label">Afnan</div>
+      </div>
+      <div class="cat-card" onclick="scrollToSection('section-kayali')" style="background:#8a4a6e">
+        <img src="https://images.unsplash.com/photo-1590156562745-5ad0e9ea35e2?w=400&q=80" alt="Kay Ali">
+        <div class="cat-label">Kay Ali</div>
+      </div>
+      <div class="cat-card" onclick="scrollToSection('section-oud')" style="background:#3d2c1a">
+        <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=400&q=80" alt="Oud">
+        <div class="cat-label">Oud</div>
+      </div>
+      <div class="cat-card" onclick="scrollToSection('deals')" style="background:#6e4a1a">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Deals">
+        <div class="cat-label">Deals</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL FRAGRANCES -->
+<section class="section" id="section-all" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-star"></i> All Fragrances</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('All');return false;">View All</a>
+    </div>
+    <div class="products-grid" id="allGrid"></div>
+  </div>
+</section>
+
+<!-- LATTAFA -->
+<section class="section" id="section-lattafa">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-spray-can"></i> Lattafa</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('Lattafa');return false;">View All Lattafa</a>
+    </div>
+    <div class="products-grid" id="lattafaGrid"></div>
+  </div>
+</section>
+
+<!-- ARMAF -->
+<section class="section" id="section-armaf" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-spray-can"></i> Armaf</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('Armaf');return false;">View All Armaf</a>
+    </div>
+    <div class="products-grid" id="armafGrid"></div>
+  </div>
+</section>
+
+<!-- AFNAN -->
+<section class="section" id="section-afnan">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-spray-can"></i> Afnan</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('Afnan');return false;">View All Afnan</a>
+    </div>
+    <div class="products-grid" id="afnanGrid"></div>
+  </div>
+</section>
+
+<!-- KAY ALI -->
+<section class="section" id="section-kayali" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-heart"></i> Kay Ali</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('KayAli');return false;">View All Kay Ali</a>
+    </div>
+    <div class="products-grid" id="kayaliGrid"></div>
+  </div>
+</section>
+
+<!-- OUD -->
+<section class="section" id="section-oud">
+  <div class="section-inner">
+    <div class="cat-section-header">
+      <h2><i class="fa fa-fire"></i> Oud & Oriental</h2>
+      <a href="#" class="view-all" onclick="showAllCategory('Oud');return false;">View All Oud</a>
+    </div>
+    <div class="products-grid" id="oudGrid"></div>
+  </div>
+</section>
+
+<!-- DEALS -->
+<section class="section" id="deals" style="padding-top:48px;padding-bottom:48px;background:var(--bg-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Today's Best Deals For You!</h2>
+    <div class="filter-pills" id="filterPills">
+      <div class="pill active" onclick="setFilter('All',this)">All</div>
+      <div class="pill" onclick="setFilter('Lattafa',this)">Lattafa</div>
+      <div class="pill" onclick="setFilter('Armaf',this)">Armaf</div>
+      <div class="pill" onclick="setFilter('Afnan',this)">Afnan</div>
+      <div class="pill" onclick="setFilter('KayAli',this)">Kay Ali</div>
+      <div class="pill" onclick="setFilter('Oud',this)">Oud</div>
+    </div>
+    <div class="pag-wrap">
+      <div class="pag-grid" id="dealsGrid"></div>
+      <div class="pag-nav" id="dealsNav"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section class="section" id="brands" style="padding-top:32px">
+  <div class="section-inner">
+    <h2 class="section-title">Choose By Brand</h2>
+    <div class="brands-grid" id="brandsGrid"></div>
+  </div>
+</section>
+
+<!-- SAVINGS -->
+<section class="section" style="padding-top:24px;background:var(--bg-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Amazing Value — Every Day</h2>
+    <div class="savings-grid">
+      <div class="savings-card" onclick="scrollToSection('section-lattafa')">
+        <div class="savings-top"><div class="save-label">From</div><div class="save-amount"><sup>$</sup>14</div><p>Explore Lattafa Fragrances</p></div>
+        <div class="savings-img"><img src="https://images.unsplash.com/photo-1547887538-047f2bd9c4c0?w=400&q=80" alt="Lattafa"></div>
+      </div>
+      <div class="savings-card" onclick="scrollToSection('section-armaf')">
+        <div class="savings-top"><div class="save-label">From</div><div class="save-amount"><sup>$</sup>18</div><p>Explore Armaf Fragrances</p></div>
+        <div class="savings-img"><img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" alt="Armaf"></div>
+      </div>
+      <div class="savings-card" onclick="scrollToSection('section-afnan')">
+        <div class="savings-top"><div class="save-label">From</div><div class="save-amount"><sup>$</sup>18</div><p>Explore Afnan Fragrances</p></div>
+        <div class="savings-img"><img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&q=80" alt="Afnan"></div>
+      </div>
+      <div class="savings-card" onclick="scrollToSection('section-kayali')">
+        <div class="savings-top"><div class="save-label">From</div><div class="save-amount"><sup>$</sup>25</div><p>Explore Kay Ali Fragrances</p></div>
+        <div class="savings-img"><img src="https://images.unsplash.com/photo-1590156562745-5ad0e9ea35e2?w=400&q=80" alt="Kay Ali"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WEEKLY POPULAR -->
+<section class="section" id="new-arrivals">
+  <div class="section-inner">
+    <h2 class="section-title">Weekly Popular Products</h2>
+    <div class="pag-wrap">
+      <div class="pag-grid" id="weeklyGrid"></div>
+      <div class="pag-nav" id="weeklyNav"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DARK BANNER -->
+<div style="width:100%;box-sizing:border-box;padding:0 24px;max-width:1320px;margin:0 auto">
+  <div class="dark-banner">
+    <div class="dark-banner-text">
+      <h2>Wholesale Prices Available</h2>
+      <p>Buy in bulk and save more with RK LuXe Scents. Premium fragrances at honest prices — that's our promise to Zimbabwe.</p>
+      <button class="btn-outline" onclick="scrollToSection('deals')">Learn More</button>
+    </div>
+    <div class="dark-banner-img">
+      <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=600&q=80" alt="Perfumes">
+    </div>
+  </div>
+</div>
+
+<!-- MOST SELLING -->
+<section class="section" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Most Selling Products</h2>
+    <div class="pag-wrap">
+      <div class="pag-grid" id="mostSellingGrid"></div>
+      <div class="pag-nav" id="mostSellingNav"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASHBACK BANNER -->
+<section class="section">
+  <div class="section-inner">
+    <div class="cashback-banner">
+      <div style="flex:1;min-width:0">
+        <h2>Wholesale Available</h2>
+        <p>Contact us for wholesale pricing on bulk orders. Retail & wholesale shop in Harare CBD.</p>
+        <button class="btn-primary" style="margin-top:24px;border-color:var(--dark);background:var(--dark);color:#e8c47a;border-radius:40px" onclick="showToast('Contact us on WhatsApp for wholesale!')">Contact Us</button>
+      </div>
+      <div class="cashback-cards">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Perfume Collection" style="border-radius:16px;width:100%">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRENDING -->
+<section class="section" id="delivery" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Trending Fragrances!</h2>
+    <div class="trending-grid">
+      <div class="trending-card" style="background:#f5f0e8" onclick="scrollToSection('section-armaf')">
+        <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=700&q=80" alt="Armaf Fragrances">
+        <div class="trending-info">
+          <h3>Armaf World</h3>
+          <p>Club De Nuit collection & more</p>
+          <button class="btn-dark">Shop Now</button>
+        </div>
+      </div>
+      <div class="trending-card" style="background:#f0eef5" onclick="scrollToSection('section-lattafa')">
+        <img src="https://images.unsplash.com/photo-1547887538-047f2bd9c4c0?w=700&q=80" alt="Lattafa Fragrances">
+        <div class="trending-info">
+          <h3>Lattafa World</h3>
+          <p>Asad, Yara, Hawas & more</p>
+          <button class="btn-dark">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORES -->
+<section class="section">
+  <div class="section-inner">
+    <h2 class="section-title">Our Collections</h2>
+    <div class="stores-grid">
+      <div class="store-card">
+        <div class="store-img"><img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80" alt="RK LuXe Scents"></div>
+        <div class="store-info">
+          <h4>RK LuXe Scents Main</h4>
+          <p>Lattafa · Armaf · Afnan</p>
+          <div class="store-delivery"><i class="fa fa-map-marker-alt"></i> Harare CBD · Delivery available</div>
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="store-img"><img src="https://images.unsplash.com/photo-1590156562745-5ad0e9ea35e2?w=400&q=80" alt="Kay Ali"></div>
+        <div class="store-info">
+          <h4>Kay Ali Collection</h4>
+          <p>Elixir · Vanilla · Rose</p>
+          <div class="store-delivery"><i class="fa fa-map-marker-alt"></i> Harare CBD · Delivery available</div>
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="store-img"><img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=400&q=80" alt="Oud Collection"></div>
+        <div class="store-info">
+          <h4>Oud & Oriental</h4>
+          <p>Arabic · Oud · Premium</p>
+          <div class="store-delivery"><i class="fa fa-map-marker-alt"></i> Harare CBD · Delivery available</div>
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="store-img"><img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&q=80" alt="Wholesale"></div>
+        <div class="store-info">
+          <h4>Wholesale Zone</h4>
+          <p>Bulk · Retail · Wholesale</p>
+          <div class="store-delivery"><i class="fa fa-map-marker-alt"></i> Harare CBD · Delivery available</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" style="background:var(--bg-light)">
+  <div class="section-inner">
+    <h2 class="section-title">Services To Help You Shop</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-top"><h3>Frequently Asked Questions</h3><p>Learn about our authentic fragrances and delivery policies.</p></div>
+        <div class="service-img"><img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=400&q=80" alt="FAQ"></div>
+      </div>
+      <div class="service-card">
+        <div class="service-top"><h3>Payment Options</h3><p>Secure EcoCash, bank transfer and cash payments accepted.</p></div>
+        <div class="service-img"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Payment"></div>
+      </div>
+      <div class="service-card">
+        <div class="service-top"><h3>Delivery Options</h3><p>Fast and reliable delivery across Zimbabwe from Harare CBD.</p></div>
+        <div class="service-img"><img src="https://images.unsplash.com/photo-1547887538-047f2bd9c4c0?w=400&q=80" alt="Delivery"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <div class="logo-icon" style="color:#e8c47a"><i class="fa fa-spray-can"></i></div>
+        <div class="logo-text">RK LuXe Scents<span>Affordable Luxury Fragrances</span></div>
+      </a>
+      <p>Retail and wholesale shop selling very affordable luxury fragrances. Located in Harare CBD, Zimbabwe.</p>
+      <div class="footer-payments">
+        <h5>Accepted Payments</h5>
+        <div class="payment-icons">
+          <span class="pay-badge">EcoCash</span>
+          <span class="pay-badge">Visa</span>
+          <span class="pay-badge">MC</span>
+          <span class="pay-badge">ZimSwitch</span>
+          <span class="pay-badge">Cash</span>
+          <span class="pay-badge">Transfer</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#section-all">All Fragrances</a></li>
+        <li><a href="#section-lattafa">Lattafa</a></li>
+        <li><a href="#section-armaf">Armaf</a></li>
+        <li><a href="#section-afnan">Afnan</a></li>
+        <li><a href="#section-kayali">Kay Ali</a></li>
+        <li><a href="#deals">Deals & Offers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>About Us</h4>
+      <ul>
+        <li><a href="#">About RK LuXe</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Wholesale Info</a></li>
+        <li><a href="#">Find Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Authenticity</a></li>
+        <li><a href="#">Wholesale</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Gift Wrapping</a></li>
+        <li><a href="#">Account Signup</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Track Orders</a></li>
+        <li><a href="https://wa.me/263" target="_blank">WhatsApp Us</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">Security</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-inner">
+    <div class="footer-bottom">
+      <div class="footer-bottom-links">
+        <a href="#">Become Seller</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy & Policy</a>
+      </div>
+      <div class="footer-copy">© 2025 RK LuXe Scents. All Rights Reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3><i class="fa fa-shopping-cart" style="margin-right:8px"></i> Your Cart</h3>
+    <button class="cart-close" onclick="toggleCart()"><i class="fa fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">
+      <i class="fa fa-shopping-cart"></i>
+      <p style="font-size:15px;font-weight:600;margin-bottom:6px">Your cart is empty</p>
+      <p style="font-size:13px">Add some fragrances to get started</p>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+    <button class="btn-checkout" onclick="checkout()">Proceed to Checkout</button>
+  </div>
+</div>
+<div class="overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+<!-- PDP PAGE -->
+<div class="pdp-page" id="pdpPage">
+  <div class="pdp-topbar">
+    <button class="pdp-back" onclick="closePDP()">
+      <i class="fa fa-arrow-left"></i> Back
+    </button>
+    <div class="pdp-breadcrumb" id="pdpBreadcrumb">
+      Home &rsaquo; <span id="pdpBreadCat">Category</span> &rsaquo; <span id="pdpBreadName">Product</span>
+    </div>
+  </div>
+  <div class="pdp-inner">
+    <div class="pdp-main">
+      <div class="pdp-gallery">
+        <div class="pdp-main-img">
+          <img id="pdpMainImg" src="" alt="Product">
+        </div>
+        <div class="pdp-thumbs" id="pdpThumbs"></div>
+      </div>
+      <div class="pdp-info" id="pdpInfo"></div>
+    </div>
+    <div class="pdp-related" id="pdpRelated"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// Unsplash images by scent type
+const imgs = {
+  oriental: 'https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=400&q=80',
+  floral: 'https://images.unsplash.com/photo-1590156562745-5ad0e9ea35e2?w=400&q=80',
+  woody: 'https://images.unsplash.com/photo-1547887538-047f2bd9c4c0?w=400&q=80',
+  fresh: 'https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&q=80',
+  oud: 'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=400&q=80',
+  sweet: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80',
+  musk: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80',
+  citrus: 'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80',
+};
+
+const products = [
+  // LATTAFA
+  {id:1,name:"Lattafa Asad Bourbon",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:14,img:imgs.woody,desc:"Lattafa Asad Bourbon 100mls. Rich bourbon and oud inspired fragrance with lasting power.",colors:["#8B6914","#2d1a4a"],stock:8,badge:"Sale",size:"100mls"},
+  {id:2,name:"Lattafa Asad Zanzibar",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:14,img:imgs.oriental,desc:"Lattafa Asad Zanzibar 100mls. Exotic spicy oriental blend with warm woody base notes.",colors:["#4a3060","#8B6914"],stock:6,badge:"Sale",size:"100mls"},
+  {id:3,name:"Lattafa Yara Pink",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:14,img:imgs.floral,desc:"Lattafa Yara Pink 100mls. Feminine floral fragrance with sweet berry and rose notes.",colors:["#e8a0b0","#fff"],stock:10,badge:"Sale",size:"100mls"},
+  {id:4,name:"Lattafa Asad Black",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:14,img:imgs.oud,desc:"Lattafa Asad Black 100mls. Bold and intense masculine fragrance with dark oud and musk.",colors:["#1a1a1a","#8B6914"],stock:5,badge:"Sale",size:"100mls"},
+  {id:5,name:"Lattafa Yara Candy",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:14,img:imgs.sweet,desc:"Lattafa Yara Candy 100mls. Sweet gourmand fragrance with candy, vanilla and caramel notes.",colors:["#e8a0b0","#f0d090"],stock:7,badge:"Sale",size:"100mls"},
+  {id:6,name:"Lattafa Sublime",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:15,img:imgs.floral,desc:"Lattafa Sublime 100mls. Elegant floral-woody fragrance perfect for every occasion.",colors:["#c9963e","#fff"],stock:4,badge:"Sale",size:"100mls"},
+  {id:7,name:"Lattafa His Confession",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:30,img:imgs.musk,desc:"Lattafa His Confession 100mls. Sophisticated masculine scent with spicy and musky notes.",colors:["#1a1a1a","#c9963e"],stock:3,badge:"Sale",size:"100mls"},
+  {id:8,name:"Lattafa Oud For Glory",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:15,img:imgs.oud,desc:"Lattafa Oud For Glory 100mls. Premium oud-based fragrance with rich oriental heritage.",colors:["#4a3060","#8B6914"],stock:5,badge:"Sale",size:"100mls"},
+  {id:9,name:"Lattafa Haayati",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:15,img:imgs.floral,desc:"Lattafa Haayati 100mls. Romantic oriental fragrance with floral and musky heart notes.",colors:["#e8a0b0","#4a3060"],stock:6,badge:"Sale",size:"100mls"},
+  {id:10,name:"Lattafa Angham",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:30,img:imgs.oriental,desc:"Lattafa Angham 100mls. Luxurious oriental composition with precious woods and spices.",colors:["#8B6914","#4a3060"],stock:3,badge:"Sale",size:"100mls"},
+  {id:11,name:"Lattafa Mashrabya",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:18,img:imgs.woody,desc:"Lattafa Mashrabya 100mls. Arabic-inspired fragrance with rich oud, amber and spice.",colors:["#8B6914","#1a0a2e"],stock:4,badge:"Sale",size:"100mls"},
+  {id:12,name:"Hawas Fire",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:20,img:imgs.oriental,desc:"Lattafa Hawas Fire 100mls. Fiery and passionate scent with bold spicy and citrus notes.",colors:["#c0392b","#8B6914"],stock:8,badge:"Sale",size:"100mls"},
+  {id:13,name:"Hawas Kobra",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:20,img:imgs.woody,desc:"Lattafa Hawas Kobra 100mls. Powerful masculine fragrance with dark and smoky character.",colors:["#1a1a1a","#4a3060"],stock:5,badge:"Sale",size:"100mls"},
+  {id:14,name:"Hawas For Him",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:20,img:imgs.fresh,desc:"Lattafa Hawas For Him 100mls. Fresh aquatic masculine scent with captivating depth.",colors:["#0d6b8a","#1a1a1a"],stock:6,badge:"Sale",size:"100mls"},
+  {id:15,name:"Hawas Malibu",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:20,img:imgs.citrus,desc:"Lattafa Hawas Malibu 100mls. Sun-kissed tropical fragrance with fresh citrus and woody notes.",colors:["#0d6b8a","#8B6914"],stock:4,badge:"Sale",size:"100mls"},
+  {id:16,name:"Yara Elixir",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:18,img:imgs.sweet,desc:"Lattafa Yara Elixir 100mls. Alluring feminine elixir with sweet floral and gourmand accords.",colors:["#e8a0b0","#f0d090"],stock:7,badge:"Sale",size:"100mls"},
+  {id:17,name:"Taskeen Caramel Cascade",brand:"Lattafa",category:"Lattafa",tags:["Lattafa"],price:18,img:imgs.sweet,desc:"Lattafa Taskeen Caramel Cascade 100mls. Sweet caramel waterfall of warmth and comfort.",colors:["#8B6914","#f0d090"],stock:5,badge:"Sale",size:"100mls"},
+  {id:18,name:"Attaral Wesal",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:20,img:imgs.oud,desc:"Lattafa Attaral Wesal 100mls. Traditional Arabic oud fragrance with timeless elegance.",colors:["#8B6914","#4a3060"],stock:3,badge:"Sale",size:"100mls"},
+  {id:19,name:"Qahir Al Wataniah",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:40,img:imgs.oud,desc:"Lattafa Qahir Al Wataniah 100mls. Premium oriental composition with majestic oud and spices.",colors:["#8B6914","#1a0a2e"],stock:2,badge:"Premium",size:"100mls"},
+  // ARMAF
+  {id:20,name:"Armaf Club De Nuit Iconic",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.fresh,desc:"Armaf Club De Nuit Iconic 105mls. Fresh aquatic scent inspired by legendary blue fragrances.",colors:["#0d6b8a","#1a1a1a"],stock:8,badge:"Popular",size:"105mls"},
+  {id:21,name:"Armaf Club De Nuit Sillage",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.fresh,desc:"Armaf Club De Nuit Sillage 105mls. Sophisticated trail-leaving fragrance with exceptional longevity.",colors:["#0d6b8a","#4a3060"],stock:6,badge:"Popular",size:"105mls"},
+  {id:22,name:"Armaf Club De Nuit Maleka",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.floral,desc:"Armaf Club De Nuit Maleka 105mls. Feminine floral royalty with elegant rose and musk.",colors:["#e8a0b0","#c9963e"],stock:5,badge:"Popular",size:"105mls"},
+  {id:23,name:"Armaf Club De Nuit Oud",brand:"Armaf",category:"Armaf",tags:["Armaf","Oud"],price:25,img:imgs.oud,desc:"Armaf Club De Nuit Oud 105mls. Rich oud-infused version of the iconic Club De Nuit.",colors:["#4a3060","#8B6914"],stock:4,badge:"Popular",size:"105mls"},
+  {id:24,name:"Armaf Club De Nuit Woman",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.floral,desc:"Armaf Club De Nuit Woman 105mls. Elegant feminine interpretation of the CDN collection.",colors:["#e8a0b0","#fff"],stock:5,badge:"Popular",size:"105mls"},
+  {id:25,name:"Armaf Club De Nuit Untold",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.musk,desc:"Armaf Club De Nuit Untold 105mls. Mysterious unisex fragrance with smoky and musky heart.",colors:["#1a1a1a","#4a3060"],stock:3,badge:"Popular",size:"105mls"},
+  {id:26,name:"Armaf Club De Nuit Urban Elixir",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:30,img:imgs.citrus,desc:"Armaf Club De Nuit Urban Elixir 105mls. Modern urban twist on the classic with citrus spark.",colors:["#c9963e","#1a1a1a"],stock:4,badge:"New",size:"105mls"},
+  {id:27,name:"Armaf Supremacy Collector's Edition",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:35,img:imgs.oriental,desc:"Armaf Supremacy Collector's Edition 100mls. Limited collector's fragrance of ultimate luxury.",colors:["#c9963e","#4a3060"],stock:2,badge:"Limited",size:"100mls"},
+  {id:28,name:"Armaf Island Breeze",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:18,img:imgs.citrus,desc:"Armaf Island Breeze 100mls. Tropical fresh scent with coconut, sea salt and floral notes.",colors:["#0d6b8a","#f0d090"],stock:6,badge:"Sale",size:"100mls"},
+  {id:29,name:"Armaf Bon Bon",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:20,img:imgs.sweet,desc:"Armaf Bon Bon 100mls. Playful gourmand fragrance with candy and sweet floral character.",colors:["#e8a0b0","#f0d090"],stock:5,badge:"Sale",size:"100mls"},
+  {id:30,name:"Armaf Instinct Noir",brand:"Armaf",category:"Armaf",tags:["Armaf"],price:25,img:imgs.musk,desc:"Armaf Instinct Noir 100mls. Dark seductive masculine fragrance for the confident man.",colors:["#1a1a1a","#4a3060"],stock:4,badge:"Sale",size:"100mls"},
+  // AFNAN
+  {id:31,name:"Afnan 9pm",brand:"Afnan",category:"Afnan",tags:["Afnan"],price:18,img:imgs.oriental,desc:"Afnan 9pm 100mls. Evening-inspired oriental fragrance with warm spices and amber.",colors:["#c9963e","#1a1a1a"],stock:8,badge:"Sale",size:"100mls"},
+  {id:32,name:"Afnan 9pm Rebel",brand:"Afnan",category:"Afnan",tags:["Afnan"],price:18,img:imgs.oriental,desc:"Afnan 9pm Rebel 100mls. Rebellious twist on the 9pm classic with bolder character.",colors:["#c0392b","#1a1a1a"],stock:6,badge:"Sale",size:"100mls"},
+  {id:33,name:"Afnan Turathi Electric",brand:"Afnan",category:"Afnan",tags:["Afnan"],price:60,img:imgs.oud,desc:"Afnan Turathi Electric 100mls. Electrifying oud masterpiece — a true luxury statement.",colors:["#8B6914","#4a3060"],stock:2,badge:"Luxury",size:"100mls"},
+  {id:34,name:"Afnan Odyssey Bahamas",brand:"Afnan",category:"Afnan",tags:["Afnan"],price:15,img:imgs.citrus,desc:"Afnan Odyssey Bahamas. Fresh tropical scent evoking Caribbean island breezes.",colors:["#0d6b8a","#f0d090"],stock:7,badge:"Sale",size:"100mls"},
+  {id:35,name:"Afnan Odyssey Aoud",brand:"Afnan",category:"Afnan",tags:["Afnan","Oud"],price:15,img:imgs.oud,desc:"Afnan Odyssey Aoud 100mls. Adventurous oud journey with rich oriental spices.",colors:["#4a3060","#8B6914"],stock:5,badge:"Sale",size:"100mls"},
+  {id:36,name:"Afnan Ahmed AHL",brand:"Afnan",category:"Afnan",tags:["Afnan"],price:20,img:imgs.woody,desc:"Afnan Ahmed AHL 100mls. Sophisticated masculine fragrance with warm woody character.",colors:["#8B6914","#1a1a1a"],stock:4,badge:"Sale",size:"100mls"},
+  // KAY ALI
+  {id:37,name:"Kay Ali Elixir",brand:"KayAli",category:"KayAli",tags:["KayAli"],price:25,img:imgs.oriental,desc:"Kay Ali Elixir 100mls. Opulent oriental elixir with rich amber, oud and precious woods.",colors:["#c9963e","#4a3060"],stock:5,badge:"Sale",size:"100mls"},
+  {id:38,name:"Kay Ali Bouje Marshmallow",brand:"KayAli",category:"KayAli",tags:["KayAli"],price:25,img:imgs.sweet,desc:"Kay Ali Bouje Marshmallow 100mls. Luxurious sweet gourmand with fluffy marshmallow accord.",colors:["#f0d090","#e8a0b0"],stock:4,badge:"Sale",size:"100mls"},
+  {id:39,name:"Kay Ali Vanilla",brand:"KayAli",category:"KayAli",tags:["KayAli"],price:25,img:imgs.sweet,desc:"Kay Ali Vanilla 100mls. Warm creamy vanilla fragrance, comforting and sensual.",colors:["#f0d090","#8B6914"],stock:6,badge:"Sale",size:"100mls"},
+  {id:40,name:"Kay Ali Vanilla Coco",brand:"KayAli",category:"KayAli",tags:["KayAli"],price:25,img:imgs.sweet,desc:"Kay Ali Vanilla Coco 100mls. Tropical vanilla with coconut twist for summer elegance.",colors:["#f0d090","#fff"],stock:5,badge:"Sale",size:"100mls"},
+  {id:41,name:"Kay Ali Rose Royale",brand:"KayAli",category:"KayAli",tags:["KayAli"],price:25,img:imgs.floral,desc:"Kay Ali Rose Royale 100mls. Royal rose fragrance with lush petals and sophisticated depth.",colors:["#e8a0b0","#c9963e"],stock:4,badge:"Sale",size:"100mls"},
+  // OUD / SPECIAL
+  {id:42,name:"Turathi",brand:"Special",category:"Oud",tags:["Oud","Special"],price:60,img:imgs.oud,desc:"Turathi 100mls. Heritage-inspired oud composition celebrating traditional Arabic perfumery.",colors:["#8B6914","#4a3060"],stock:2,badge:"Premium",size:"100mls"},
+  {id:43,name:"Art of Universe",brand:"Special",category:"Oud",tags:["Oud","Special"],price:30,img:imgs.oriental,desc:"Art of Universe 100mls. Creative oriental composition with unique artistic character.",colors:["#4a3060","#c9963e"],stock:3,badge:"Sale",size:"100mls"},
+  {id:44,name:"Kharma Karaz",brand:"Special",category:"Oud",tags:["Oud","Special"],price:18,img:imgs.woody,desc:"Kharma Karaz 100mls. Karmic woody oriental with balanced spice and depth.",colors:["#8B6914","#4a3060"],stock:5,badge:"Sale",size:"100mls"},
+  {id:45,name:"Asad Elixir",brand:"Lattafa",category:"Lattafa",tags:["Lattafa","Oud"],price:20,img:imgs.oud,desc:"Lattafa Asad Elixir 100mls. Powerful elixir of bold oud and intoxicating oriental spices.",colors:["#8B6914","#4a3060"],stock:4,badge:"Sale",size:"100mls"},
+  {id:46,name:"Coffee Blend",brand:"Special",category:"Oud",tags:["Special"],price:25,img:imgs.oriental,desc:"Coffee Blend 100mls. Unique coffee-infused fragrance with warm oriental and gourmand notes.",colors:["#4a2c1a","#c9963e"],stock:4,badge:"Sale",size:"100mls"},
+  {id:47,name:"Milky Way",brand:"Special",category:"Oud",tags:["Special"],price:25,img:imgs.sweet,desc:"Milky Way 100mls. Soft milky fragrance with powdery and sweet comforting character.",colors:["#f0d090","#fff"],stock:5,badge:"Sale",size:"100mls"},
+  {id:48,name:"Oud Mood",brand:"Special",category:"Oud",tags:["Oud","Special"],price:20,img:imgs.oud,desc:"Oud Mood 100mls. Mellow oud fragrance with smooth and approachable oriental character.",colors:["#8B6914","#4a3060"],stock:6,badge:"Sale",size:"100mls"},
+  {id:49,name:"Teriaq Intense",brand:"Special",category:"Oud",tags:["Oud","Special"],price:20,img:imgs.oriental,desc:"Teriaq Intense 100mls. Intense and powerful oriental with deep spices and oud.",colors:["#4a3060","#8B6914"],stock:4,badge:"Sale",size:"100mls"},
+  {id:50,name:"Eclaire Banoffi",brand:"Special",category:"Oud",tags:["Special"],price:18,img:imgs.sweet,desc:"Eclaire Banoffi 100mls. Deliciously sweet gourmand inspired by the classic banoffee dessert.",colors:["#f0d090","#8B6914"],stock:5,badge:"Sale",size:"100mls"},
+  {id:51,name:"Vanilla Voyage",brand:"Special",category:"Oud",tags:["Special"],price:25,img:imgs.sweet,desc:"Vanilla Voyage 100mls. Adventurous vanilla journey with exotic spice and floral accompaniment.",colors:["#f0d090","#4a3060"],stock:4,badge:"Sale",size:"100mls"},
+];
+
+const brands = [
+  {name:"Lattafa",sub:"14+ fragrances available",color:"#1a0a2e",letter:"L",section:"section-lattafa"},
+  {name:"Armaf",sub:"Club De Nuit & more",color:"#2d1a4a",letter:"A",section:"section-armaf"},
+  {name:"Afnan",sub:"9pm, Turathi & more",color:"#4a2c6e",letter:"A",section:"section-afnan"},
+  {name:"Kay Ali",sub:"Elixir, Vanilla & more",color:"#8a4a6e",letter:"K",section:"section-kayali"},
+  {name:"Oud",sub:"Oriental & Arabic scents",color:"#3d2c1a",letter:"O",section:"section-oud"},
+  {name:"Lattafa Hawas",sub:"Fire, Kobra & more",color:"#c0392b",letter:"H",section:"section-lattafa"},
+  {name:"Club De Nuit",sub:"Full collection",color:"#0d6b8a",letter:"C",section:"section-armaf"},
+  {name:"Wholesale",sub:"Bulk pricing available",color:"#8a6320",letter:"W",section:"deals"},
+];
+
+let cart=[];
+let activeFilter='All';
+let cartOpen=false;
+let wishlist=new Set();
+const pagState={deals:{page:0},weekly:{page:0},mostSelling:{page:0}};
+const PAGE_SIZE=3;
+
+function productCardHTML(p){
+  const isWish=wishlist.has(p.id);
+  return `<div class="product-card" onclick="openPDP(${p.id})">
+    <div class="product-img">
+      ${p.badge?`<div style="position:absolute;top:10px;left:10px;background:var(--dark);color:#e8c47a;font-size:10px;font-weight:700;padding:3px 8px;border-radius:12px;z-index:2">${p.badge}</div>`:''}
+      <img src="${p.img}" alt="${p.name}" loading="lazy">
+      <button class="wishlist-btn${isWish?' active':''}" onclick="toggleWish(event,${p.id})"><i class="fa fa-heart"></i></button>
+    </div>
+    <div class="product-info">
+      <div class="product-name">${p.name}</div>
+      <div class="product-desc">${p.desc.substring(0,60)}...</div>
+      <div class="product-stars"><span class="stars">★★★★★</span><span class="review-count">(${20+p.id*3})</span></div>
+      <div class="product-bottom">
+        <div class="product-price"><sup>$</sup>${p.price}<sup style="font-size:9px">.00</sup></div>
+        <button class="btn-cart" onclick="addToCart(event,${p.id})">Add to Cart</button>
+      </div>
+    </div>
+  </div>`;}
+
+function renderCategorySection(filterFn,gridId){
+  const items=products.filter(filterFn);
+  const el=document.getElementById(gridId);
+  if(el)el.innerHTML=items.length?items.map(p=>productCardHTML(p)).join(''):'<div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--text-muted)">No products found</div>';}
+
+function renderAllSections(){
+  renderCategorySection(()=>true,'allGrid');
+  renderCategorySection(p=>p.category==='Lattafa','lattafaGrid');
+  renderCategorySection(p=>p.category==='Armaf','armafGrid');
+  renderCategorySection(p=>p.category==='Afnan','afnanGrid');
+  renderCategorySection(p=>p.category==='KayAli','kayaliGrid');
+  renderCategorySection(p=>p.category==='Oud','oudGrid');}
+
+function getPaginatedProducts(sliderKey){
+  if(sliderKey==='deals'){
+    if(activeFilter==='All')return products;
+    return products.filter(p=>p.category===activeFilter||p.tags.includes(activeFilter));}
+  if(sliderKey==='weekly'){if(!window._weeklyOrder)window._weeklyOrder=[...products].sort(()=>Math.random()-.5);return window._weeklyOrder;}
+  if(sliderKey==='mostSelling')return[...products].sort((a,b)=>b.stock-a.stock);
+  return products;}
+
+function renderPaginatedSlider(sliderKey){
+  const gridId=sliderKey==='deals'?'dealsGrid':sliderKey==='weekly'?'weeklyGrid':'mostSellingGrid';
+  const navId=sliderKey==='deals'?'dealsNav':sliderKey==='weekly'?'weeklyNav':'mostSellingNav';
+  const prods=getPaginatedProducts(sliderKey);
+  const page=pagState[sliderKey].page;
+  const totalPages=Math.ceil(prods.length/PAGE_SIZE);
+  const slice=prods.slice(page*PAGE_SIZE,page*PAGE_SIZE+PAGE_SIZE);
+  document.getElementById(gridId).innerHTML=slice.map(p=>productCardHTML(p)).join('');
+  const dots=Array.from({length:totalPages},(_,i)=>`<button class="pag-dot${i===page?' active':''}" onclick="goPage('${sliderKey}',${i})"></button>`).join('');
+  document.getElementById(navId).innerHTML=`<div class="pag-dots">${dots}</div><button class="pag-btn" onclick="goPage('${sliderKey}',${page-1})" ${page===0?'disabled':''}>&#8249;</button><button class="pag-btn" onclick="goPage('${sliderKey}',${page+1})" ${page>=totalPages-1?'disabled':''}>&#8250;</button>`;}
+
+function goPage(sliderKey,page){
+  const prods=getPaginatedProducts(sliderKey);
+  const totalPages=Math.ceil(prods.length/PAGE_SIZE);
+  if(page<0||page>=totalPages)return;
+  pagState[sliderKey].page=page;
+  renderPaginatedSlider(sliderKey);}
+
+function renderBrands(){
+  document.getElementById('brandsGrid').innerHTML=brands.map(b=>`<div class="brand-card" onclick="scrollToSection('${b.section}')"><div style="width:48px;height:48px;border-radius:50%;background:${b.color};display:flex;align-items:center;justify-content:center;color:#e8c47a;font-size:18px;font-weight:800;flex-shrink:0">${b.letter}</div><div class="brand-info"><div class="brand-name">${b.name}</div><div class="brand-sub">${b.sub}</div></div></div>`).join('');}
+
+function init(){renderAllSections();renderPaginatedSlider('deals');renderPaginatedSlider('weekly');renderPaginatedSlider('mostSelling');renderBrands();}
+
+function showAllCategory(cat){
+  const map={'All':'section-all','Lattafa':'section-lattafa','Armaf':'section-armaf','Afnan':'section-afnan','KayAli':'section-kayali','Oud':'section-oud'};
+  if(map[cat])scrollToSection(map[cat]);}
+
+function setFilter(cat,el){activeFilter=cat;document.querySelectorAll('#filterPills .pill').forEach(p=>p.classList.remove('active'));el.classList.add('active');pagState.deals.page=0;renderPaginatedSlider('deals');}
+
+function toggleWish(e,id){e.stopPropagation();if(wishlist.has(id))wishlist.delete(id);else wishlist.add(id);renderAllSections();renderPaginatedSlider('deals');renderPaginatedSlider('weekly');renderPaginatedSlider('mostSelling');showToast(wishlist.has(id)?'Added to wishlist':'Removed from wishlist');}
+
+function addToCart(e,id){e.stopPropagation();const p=products.find(x=>x.id===id);const existing=cart.find(x=>x.id===id);if(existing)existing.qty++;else cart.push({...p,qty:1});updateCartUI();showToast(`${p.name} added to cart`);}
+function removeFromCart(id){cart=cart.filter(x=>x.id!==id);updateCartUI();}
+function changeQty(id,delta){const item=cart.find(x=>x.id===id);if(!item)return;item.qty+=delta;if(item.qty<=0)removeFromCart(id);else updateCartUI();}
+function updateCartUI(){
+  const total=cart.reduce((s,i)=>s+i.qty,0);
+  document.getElementById('cartCount').textContent=total;
+  const isEmpty=cart.length===0;
+  document.getElementById('cartEmpty').style.display=isEmpty?'block':'none';
+  document.getElementById('cartFooter').style.display=isEmpty?'none':'block';
+  if(!isEmpty){
+    const totalPrice=cart.reduce((s,i)=>s+(i.price*i.qty),0);
+    document.getElementById('cartTotal').textContent='$'+totalPrice.toFixed(2);
+    document.getElementById('cartItems').innerHTML=`<div class="cart-empty" id="cartEmpty" style="display:none"></div>${cart.map(item=>`<div class="cart-item"><img class="cart-item-img" src="${item.img}" alt="${item.name}"><div class="cart-item-info"><h4>${item.name}</h4><p>${item.size||'100mls'}</p><div class="cart-item-price">$${(item.price*item.qty).toFixed(2)}</div><div class="qty-ctrl"><button class="qty-btn" onclick="changeQty(${item.id},-1)">−</button><span class="qty-num">${item.qty}</span><button class="qty-btn" onclick="changeQty(${item.id},1)">+</button></div></div><button class="cart-item-remove" onclick="removeFromCart(${item.id})"><i class="fa fa-trash"></i></button></div>`).join('')}`;}}
+
+function toggleCart(){cartOpen=!cartOpen;document.getElementById('cartDrawer').classList.toggle('open',cartOpen);document.getElementById('cartOverlay').classList.toggle('open',cartOpen);document.getElementById('overlay').classList.remove('open');document.getElementById('mobileNav').classList.remove('open');}
+function checkout(){if(cart.length===0){showToast('Your cart is empty!');return;}const msg=`Hi RK LuXe Scents! I'd like to order:\n${cart.map(i=>`- ${i.name} x${i.qty} = $${(i.price*i.qty).toFixed(2)}`).join('\n')}\nTotal: $${cart.reduce((s,i)=>s+(i.price*i.qty),0).toFixed(2)}`;window.open(`https://wa.me/263?text=${encodeURIComponent(msg)}`,'_blank');}
+
+let pdpQty=1;
+function openPDP(id){
+  const p=products.find(x=>x.id===id);if(!p)return;
+  pdpQty=1;
+  document.getElementById('pdpBreadCat').textContent=p.brand;
+  document.getElementById('pdpBreadName').textContent=p.name;
+  document.getElementById('pdpMainImg').src=p.img;
+  document.getElementById('pdpThumbs').innerHTML=[p.img,p.img,p.img].map((img,i)=>`<div class="pdp-thumb${i===0?' active':''}" onclick="pdpSwitchThumb(this,'${img}')"><img src="${img}" alt="${p.name}"></div>`).join('');
+  document.getElementById('pdpInfo').innerHTML=`${p.badge?`<div class="pdp-badge">${p.badge}</div>`:''}<h1 class="pdp-name">${p.name}</h1><div class="pdp-stars-row"><span class="stars" style="font-size:16px">★★★★★</span><span>4.9 &nbsp;|&nbsp; ${20+p.id*3} reviews</span></div><div class="pdp-price-row"><div class="pdp-price"><sup>$</sup>${p.price}<sup style="font-size:16px">.00</sup></div></div><div class="pdp-monthly">${p.size||'100mls'} · Eau de Parfum</div><div class="pdp-desc">${p.desc}</div><div class="pdp-stock-note"><i class="fa fa-fire"></i> Only ${p.stock} items left — order now!</div><div class="pdp-qty-row"><div class="pdp-label" style="margin:0">Qty</div><div class="pdp-qty-ctrl"><button class="qty-btn" onclick="pdpChangeQty(-1)">−</button><span class="qty-num" id="pdpQtyDisplay">1</span><button class="qty-btn" onclick="pdpChangeQty(1)">+</button></div></div><div class="pdp-btns"><button class="pdp-btn-buy" onclick="pdpBuyNow(${p.id})">Buy Now</button><button class="pdp-btn-cart" onclick="pdpAddToCart(${p.id})">Add to Cart</button></div><div class="pdp-delivery"><div class="pdp-delivery-item"><i class="fa fa-truck"></i><div><h5>Harare CBD Pickup</h5><p>Visit us in Harare CBD for same-day pickup</p></div></div><div class="pdp-delivery-item"><i class="fa fa-motorcycle"></i><div><h5>Delivery Available</h5><p>Contact us on WhatsApp to arrange delivery</p></div></div><div class="pdp-delivery-item"><i class="fa fa-certificate"></i><div><h5>100% Authentic</h5><p>All fragrances are genuine and authentic</p></div></div></div>`;
+  const related=products.filter(x=>x.brand===p.brand&&x.id!==p.id).slice(0,4);
+  document.getElementById('pdpRelated').innerHTML=related.length?`<h3>You May Also Like</h3><div class="pdp-related-grid">${related.map(r=>productCardHTML(r)).join('')}</div>`:'';
+  document.getElementById('pdpPage').classList.add('open');
+  document.getElementById('pdpPage').scrollTop=0;
+  document.body.style.overflow='hidden';}
+
+function closePDP(){document.getElementById('pdpPage').classList.remove('open');document.body.style.overflow='';}
+function pdpSwitchThumb(el,src){document.getElementById('pdpMainImg').src=src;document.querySelectorAll('.pdp-thumb').forEach(t=>t.classList.remove('active'));el.classList.add('active');}
+function pdpChangeQty(delta){pdpQty=Math.max(1,pdpQty+delta);const el=document.getElementById('pdpQtyDisplay');if(el)el.textContent=pdpQty;}
+function pdpAddToCart(id){const p=products.find(x=>x.id===id);const existing=cart.find(x=>x.id===id);if(existing)existing.qty+=pdpQty;else cart.push({...p,qty:pdpQty});updateCartUI();showToast(`${p.name} added to cart`);closePDP();setTimeout(()=>toggleCart(),350);}
+function pdpBuyNow(id){pdpAddToCart(id);setTimeout(()=>checkout(),500);}
+function toggleMobileNav(){document.getElementById('mobileNav').classList.toggle('open');document.getElementById('overlay').classList.toggle('open');}
+function closeMobileNav(){document.getElementById('mobileNav').classList.remove('open');document.getElementById('overlay').classList.remove('open');}
+function handleSearch(e){
+  const q=e.target.value.toLowerCase().trim();
+  if(!q){renderAllSections();return;}
+  const filtered=products.filter(p=>p.name.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q));
+  document.getElementById('allGrid').innerHTML=filtered.length?filtered.map(p=>productCardHTML(p)).join(''):`<div style="grid-column:1/-1;text-align:center;padding:48px;color:var(--text-muted)"><i class="fa fa-search" style="font-size:36px;margin-bottom:12px;display:block"></i><p>No fragrances found for "${e.target.value}"</p></div>`;
+  scrollToSection('section-all');}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}
+function scrollToSection(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('pdpPage').classList.contains('open'))closePDP();});
+init();
+</script>
+</body>
+</html>
